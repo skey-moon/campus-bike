@@ -1,0 +1,39 @@
+# =============================================
+# 校园共享单车系统 - Git忽略配置
+# =============================================
+
+# ==================== 通用 ====================
+.DS_Store
+*.local
+*.log
+开发运行.log
+
+# ==================== 前端 (Vue/TypeScript) ====================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+frontend/.idea/
+
+# ==================== 后端 (Spring Boot/Maven) ====================
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.m2/
+backend/.git/
+backend/db/*.db
+backend/db/*.sqlite
+
+# ==================== 构建产物 ====================
+*/target/
+*/dist/
+*/dist-ssr/
+*.class
+*.jar
+*.war
+
+# ==================== 日志文件 ====================
+*.log
+logs/
